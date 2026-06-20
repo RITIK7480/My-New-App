@@ -1,0 +1,9 @@
+{
+  "name": "The Tiebreaker",
+  "description": "An AI-powered decision-making and communication platform combining intelligent guidance, comparison panels, real-time messaging, and interactive team polling.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
